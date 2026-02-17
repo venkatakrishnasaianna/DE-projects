@@ -1,0 +1,740 @@
+[
+  {
+    "district_id": "01",
+    "district_name": "Adilabad",
+    "ulb_id": "1",
+    "ulb_name": "Adilabad"
+  },
+  {
+    "district_id": "02",
+    "district_name": "Komaram Bheem Asifabad",
+    "ulb_id": "2",
+    "ulb_name": "Asifabad"
+  },
+  {
+    "district_id": "02",
+    "district_name": "Komaram Bheem Asifabad",
+    "ulb_id": "1",
+    "ulb_name": "Kaghaznagar"
+  },
+  {
+    "district_id": "03",
+    "district_name": "Mancherial",
+    "ulb_id": "1",
+    "ulb_name": "Bellampally"
+  },
+  {
+    "district_id": "03",
+    "district_name": "Mancherial",
+    "ulb_id": "4",
+    "ulb_name": "Chennur"
+  },
+  {
+    "district_id": "03",
+    "district_name": "Mancherial",
+    "ulb_id": "7",
+    "ulb_name": "Kyathanpally"
+  },
+  {
+    "district_id": "03",
+    "district_name": "Mancherial",
+    "ulb_id": "5",
+    "ulb_name": "Laxettipet"
+  },
+  {
+    "district_id": "03",
+    "district_name": "Mancherial",
+    "ulb_id": "8",
+    "ulb_name": "Mancherial MC"
+  },
+  {
+    "district_id": "04",
+    "district_name": "Nirmal",
+    "ulb_id": "1",
+    "ulb_name": "BHAINSA"
+  },
+  {
+    "district_id": "04",
+    "district_name": "Nirmal",
+    "ulb_id": "3",
+    "ulb_name": "Khanapur"
+  },
+  {
+    "district_id": "04",
+    "district_name": "Nirmal",
+    "ulb_id": "2",
+    "ulb_name": "Nirmal"
+  },
+  {
+    "district_id": "05",
+    "district_name": "Nizamabad",
+    "ulb_id": "1",
+    "ulb_name": "Armoor"
+  },
+  {
+    "district_id": "05",
+    "district_name": "Nizamabad",
+    "ulb_id": "4",
+    "ulb_name": "Bheemgal"
+  },
+  {
+    "district_id": "05",
+    "district_name": "Nizamabad",
+    "ulb_id": "2",
+    "ulb_name": "Bodhan"
+  },
+  {
+    "district_id": "05",
+    "district_name": "Nizamabad",
+    "ulb_id": "3",
+    "ulb_name": "Nizamabad MC"
+  },
+  {
+    "district_id": "06",
+    "district_name": "Jagtial",
+    "ulb_id": "5",
+    "ulb_name": "Dharmapuri"
+  },
+  {
+    "district_id": "06",
+    "district_name": "Jagtial",
+    "ulb_id": "1",
+    "ulb_name": "Jagtiyal"
+  },
+  {
+    "district_id": "06",
+    "district_name": "Jagtial",
+    "ulb_id": "2",
+    "ulb_name": "Korutla"
+  },
+  {
+    "district_id": "06",
+    "district_name": "Jagtial",
+    "ulb_id": "3",
+    "ulb_name": "Metpalli"
+  },
+  {
+    "district_id": "06",
+    "district_name": "Jagtial",
+    "ulb_id": "4",
+    "ulb_name": "Raikal"
+  },
+  {
+    "district_id": "07",
+    "district_name": "Peddapalli",
+    "ulb_id": "3",
+    "ulb_name": "Manthani"
+  },
+  {
+    "district_id": "07",
+    "district_name": "Peddapalli",
+    "ulb_id": "1",
+    "ulb_name": "Peddapalli"
+  },
+  {
+    "district_id": "07",
+    "district_name": "Peddapalli",
+    "ulb_id": "2",
+    "ulb_name": "Ramagundam MC"
+  },
+  {
+    "district_id": "07",
+    "district_name": "Peddapalli",
+    "ulb_id": "4",
+    "ulb_name": "Sulthanabad"
+  },
+  {
+    "district_id": "08",
+    "district_name": "Jayashankar Bhupalpally",
+    "ulb_id": "1",
+    "ulb_name": "Bhupalapally"
+  },
+  {
+    "district_id": "09",
+    "district_name": "BHADRADRI KOTHGUDEM",
+    "ulb_id": "5",
+    "ulb_name": "Aswaraopeta"
+  },
+  {
+    "district_id": "09",
+    "district_name": "BHADRADRI KOTHGUDEM",
+    "ulb_id": "1",
+    "ulb_name": "Kothagudem MC"
+  },
+  {
+    "district_id": "09",
+    "district_name": "BHADRADRI KOTHGUDEM",
+    "ulb_id": "2",
+    "ulb_name": "Yellandu"
+  },
+  {
+    "district_id": "10",
+    "district_name": "Mahabubabad",
+    "ulb_id": "2",
+    "ulb_name": "Dornakal"
+  },
+  {
+    "district_id": "10",
+    "district_name": "Mahabubabad",
+    "ulb_id": "5",
+    "ulb_name": "Kesamudram"
+  },
+  {
+    "district_id": "10",
+    "district_name": "Mahabubabad",
+    "ulb_id": "1",
+    "ulb_name": "Mahabubabad"
+  },
+  {
+    "district_id": "10",
+    "district_name": "Mahabubabad",
+    "ulb_id": "3",
+    "ulb_name": "Maripeda"
+  },
+  {
+    "district_id": "10",
+    "district_name": "Mahabubabad",
+    "ulb_id": "4",
+    "ulb_name": "Thorrur"
+  },
+  {
+    "district_id": "11",
+    "district_name": "Warangal",
+    "ulb_id": "1",
+    "ulb_name": "Narsampet"
+  },
+  {
+    "district_id": "11",
+    "district_name": "Warangal",
+    "ulb_id": "3",
+    "ulb_name": "Wardhannapet"
+  },
+  {
+    "district_id": "12",
+    "district_name": "Hanumakonda",
+    "ulb_id": "2",
+    "ulb_name": "Parakal"
+  },
+  {
+    "district_id": "13",
+    "district_name": "Karimnagar",
+    "ulb_id": "4",
+    "ulb_name": "Choppandandi"
+  },
+  {
+    "district_id": "13",
+    "district_name": "Karimnagar",
+    "ulb_id": "1",
+    "ulb_name": "Huzurabad"
+  },
+  {
+    "district_id": "13",
+    "district_name": "Karimnagar",
+    "ulb_id": "2",
+    "ulb_name": "Jammikunta"
+  },
+  {
+    "district_id": "13",
+    "district_name": "Karimnagar",
+    "ulb_id": "3",
+    "ulb_name": "Karimnagar MC"
+  },
+  {
+    "district_id": "14",
+    "district_name": "Rajanna Sircilla",
+    "ulb_id": "1",
+    "ulb_name": "Sircilla"
+  },
+  {
+    "district_id": "14",
+    "district_name": "Rajanna Sircilla",
+    "ulb_id": "2",
+    "ulb_name": "Vemulawada"
+  },
+  {
+    "district_id": "15",
+    "district_name": "Kamareddy",
+    "ulb_id": "2",
+    "ulb_name": "Banswada"
+  },
+  {
+    "district_id": "15",
+    "district_name": "Kamareddy",
+    "ulb_id": "4",
+    "ulb_name": "Bichkunda"
+  },
+  {
+    "district_id": "15",
+    "district_name": "Kamareddy",
+    "ulb_id": "1",
+    "ulb_name": "Kamareddy"
+  },
+  {
+    "district_id": "15",
+    "district_name": "Kamareddy",
+    "ulb_id": "3",
+    "ulb_name": "Yellareddy"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "4",
+    "ulb_name": "Andole-Jogipet"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "10",
+    "ulb_name": "Gaddapotharam"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "11",
+    "ulb_name": "Gummadidala"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "14",
+    "ulb_name": "Indresham"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "12",
+    "ulb_name": "Isnapur"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "13",
+    "ulb_name": "Jinnaram"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "9",
+    "ulb_name": "Kohir"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "5",
+    "ulb_name": "Narayankhed"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "2",
+    "ulb_name": "Sadasivapet"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "1",
+    "ulb_name": "Sangareddy"
+  },
+  {
+    "district_id": "16",
+    "district_name": "Sangareddy",
+    "ulb_id": "3",
+    "ulb_name": "Zaheerabad"
+  },
+  {
+    "district_id": "17",
+    "district_name": "Medak",
+    "ulb_id": "1",
+    "ulb_name": "Medak"
+  },
+  {
+    "district_id": "17",
+    "district_name": "Medak",
+    "ulb_id": "4",
+    "ulb_name": "Narsapur"
+  },
+  {
+    "district_id": "17",
+    "district_name": "Medak",
+    "ulb_id": "3",
+    "ulb_name": "Ramyampet"
+  },
+  {
+    "district_id": "17",
+    "district_name": "Medak",
+    "ulb_id": "2",
+    "ulb_name": "Thoopran"
+  },
+  {
+    "district_id": "18",
+    "district_name": "Siddipet",
+    "ulb_id": "5",
+    "ulb_name": "Cherial"
+  },
+  {
+    "district_id": "18",
+    "district_name": "Siddipet",
+    "ulb_id": "4",
+    "ulb_name": "Dubbaka"
+  },
+  {
+    "district_id": "18",
+    "district_name": "Siddipet",
+    "ulb_id": "1",
+    "ulb_name": "Gajwel"
+  },
+  {
+    "district_id": "18",
+    "district_name": "Siddipet",
+    "ulb_id": "3",
+    "ulb_name": "Husnabad"
+  },
+  {
+    "district_id": "19",
+    "district_name": "Jangaon",
+    "ulb_id": "1",
+    "ulb_name": "Jangaon"
+  },
+  {
+    "district_id": "19",
+    "district_name": "Jangaon",
+    "ulb_id": "2",
+    "ulb_name": "Station Ghanpur"
+  },
+  {
+    "district_id": "20",
+    "district_name": "Yadadri Bhongiri",
+    "ulb_id": "4",
+    "ulb_name": "Alair"
+  },
+  {
+    "district_id": "20",
+    "district_name": "Yadadri Bhongiri",
+    "ulb_id": "1",
+    "ulb_name": "Bhongir"
+  },
+  {
+    "district_id": "20",
+    "district_name": "Yadadri Bhongiri",
+    "ulb_id": "3",
+    "ulb_name": "Choutuppal"
+  },
+  {
+    "district_id": "20",
+    "district_name": "Yadadri Bhongiri",
+    "ulb_id": "2",
+    "ulb_name": "Mothkur"
+  },
+  {
+    "district_id": "20",
+    "district_name": "Yadadri Bhongiri",
+    "ulb_id": "5",
+    "ulb_name": "Pochampally"
+  },
+  {
+    "district_id": "20",
+    "district_name": "Yadadri Bhongiri",
+    "ulb_id": "6",
+    "ulb_name": "Yadagirigutta"
+  },
+  {
+    "district_id": "21",
+    "district_name": "Medchal-Malkajgiri",
+    "ulb_id": "14",
+    "ulb_name": "Aliyabad"
+  },
+  {
+    "district_id": "21",
+    "district_name": "Medchal-Malkajgiri",
+    "ulb_id": "15",
+    "ulb_name": "Muduchinthlapally"
+  },
+  {
+    "district_id": "21",
+    "district_name": "Medchal-Malkajgiri",
+    "ulb_id": "16",
+    "ulb_name": "Yellampet"
+  },
+  {
+    "district_id": "23",
+    "district_name": "Rangareddy",
+    "ulb_id": "9",
+    "ulb_name": "Amangal"
+  },
+  {
+    "district_id": "23",
+    "district_name": "Rangareddy",
+    "ulb_id": "18",
+    "ulb_name": "Chevella"
+  },
+  {
+    "district_id": "23",
+    "district_name": "Rangareddy",
+    "ulb_id": "1",
+    "ulb_name": "Ibrahimpatnam"
+  },
+  {
+    "district_id": "23",
+    "district_name": "Rangareddy",
+    "ulb_id": "19",
+    "ulb_name": "Moinabad"
+  },
+  {
+    "district_id": "23",
+    "district_name": "Rangareddy",
+    "ulb_id": "2",
+    "ulb_name": "Shadnagar"
+  },
+  {
+    "district_id": "23",
+    "district_name": "Rangareddy",
+    "ulb_id": "8",
+    "ulb_name": "Shankarpally"
+  },
+  {
+    "district_id": "24",
+    "district_name": "Vikarabad",
+    "ulb_id": "4",
+    "ulb_name": "Kodangal"
+  },
+  {
+    "district_id": "24",
+    "district_name": "Vikarabad",
+    "ulb_id": "3",
+    "ulb_name": "Parigi"
+  },
+  {
+    "district_id": "24",
+    "district_name": "Vikarabad",
+    "ulb_id": "1",
+    "ulb_name": "Tandur"
+  },
+  {
+    "district_id": "24",
+    "district_name": "Vikarabad",
+    "ulb_id": "2",
+    "ulb_name": "Vikarabad"
+  },
+  {
+    "district_id": "25",
+    "district_name": "Mahabubnagar",
+    "ulb_id": "5",
+    "ulb_name": "Bhoothpur"
+  },
+  {
+    "district_id": "25",
+    "district_name": "Mahabubnagar",
+    "ulb_id": "6",
+    "ulb_name": "Devarkadara"
+  },
+  {
+    "district_id": "25",
+    "district_name": "Mahabubnagar",
+    "ulb_id": "7",
+    "ulb_name": "Mahabubnagar MC"
+  },
+  {
+    "district_id": "26",
+    "district_name": "Jogulamba Gadwal",
+    "ulb_id": "4",
+    "ulb_name": "Alampur"
+  },
+  {
+    "district_id": "26",
+    "district_name": "Jogulamba Gadwal",
+    "ulb_id": "1",
+    "ulb_name": "Gadwal"
+  },
+  {
+    "district_id": "26",
+    "district_name": "Jogulamba Gadwal",
+    "ulb_id": "2",
+    "ulb_name": "Ieeja"
+  },
+  {
+    "district_id": "26",
+    "district_name": "Jogulamba Gadwal",
+    "ulb_id": "3",
+    "ulb_name": "Waddepalle"
+  },
+  {
+    "district_id": "27",
+    "district_name": "Wanaparthy",
+    "ulb_id": "5",
+    "ulb_name": "Amarchinta"
+  },
+  {
+    "district_id": "27",
+    "district_name": "Wanaparthy",
+    "ulb_id": "4",
+    "ulb_name": "Atmakur"
+  },
+  {
+    "district_id": "27",
+    "district_name": "Wanaparthy",
+    "ulb_id": "2",
+    "ulb_name": "Kothakota"
+  },
+  {
+    "district_id": "27",
+    "district_name": "Wanaparthy",
+    "ulb_id": "3",
+    "ulb_name": "Pebbair"
+  },
+  {
+    "district_id": "27",
+    "district_name": "Wanaparthy",
+    "ulb_id": "1",
+    "ulb_name": "Wanaparthy"
+  },
+  {
+    "district_id": "28",
+    "district_name": "Nagarkurnool",
+    "ulb_id": "2",
+    "ulb_name": "Kalwakurthy"
+  },
+  {
+    "district_id": "28",
+    "district_name": "Nagarkurnool",
+    "ulb_id": "4",
+    "ulb_name": "Kollapur"
+  },
+  {
+    "district_id": "28",
+    "district_name": "Nagarkurnool",
+    "ulb_id": "3",
+    "ulb_name": "Nagarkurnool"
+  },
+  {
+    "district_id": "29",
+    "district_name": "Nalgonda",
+    "ulb_id": "6",
+    "ulb_name": "Chandur"
+  },
+  {
+    "district_id": "29",
+    "district_name": "Nalgonda",
+    "ulb_id": "5",
+    "ulb_name": "Chityal"
+  },
+  {
+    "district_id": "29",
+    "district_name": "Nalgonda",
+    "ulb_id": "1",
+    "ulb_name": "Devarakonda"
+  },
+  {
+    "district_id": "29",
+    "district_name": "Nalgonda",
+    "ulb_id": "8",
+    "ulb_name": "Haliya"
+  },
+  {
+    "district_id": "29",
+    "district_name": "Nalgonda",
+    "ulb_id": "2",
+    "ulb_name": "Miryalguda"
+  },
+  {
+    "district_id": "29",
+    "district_name": "Nalgonda",
+    "ulb_id": "3",
+    "ulb_name": "Nalgonda MC"
+  },
+  {
+    "district_id": "29",
+    "district_name": "Nalgonda",
+    "ulb_id": "7",
+    "ulb_name": "Nandikonda"
+  },
+  {
+    "district_id": "30",
+    "district_name": "Suryapet",
+    "ulb_id": "1",
+    "ulb_name": "Huzurnagar"
+  },
+  {
+    "district_id": "30",
+    "district_name": "Suryapet",
+    "ulb_id": "2",
+    "ulb_name": "Kodada"
+  },
+  {
+    "district_id": "30",
+    "district_name": "Suryapet",
+    "ulb_id": "4",
+    "ulb_name": "Neredcherla"
+  },
+  {
+    "district_id": "30",
+    "district_name": "Suryapet",
+    "ulb_id": "3",
+    "ulb_name": "Suryapet"
+  },
+  {
+    "district_id": "30",
+    "district_name": "Suryapet",
+    "ulb_id": "5",
+    "ulb_name": "Tirumalagiri"
+  },
+  {
+    "district_id": "31",
+    "district_name": "Khammam",
+    "ulb_id": "5",
+    "ulb_name": "Edulapuram"
+  },
+  {
+    "district_id": "31",
+    "district_name": "Khammam",
+    "ulb_id": "6",
+    "ulb_name": "Kalluru Municipality"
+  },
+  {
+    "district_id": "31",
+    "district_name": "Khammam",
+    "ulb_id": "3",
+    "ulb_name": "Madhira"
+  },
+  {
+    "district_id": "31",
+    "district_name": "Khammam",
+    "ulb_id": "1",
+    "ulb_name": "Sathupalli"
+  },
+  {
+    "district_id": "31",
+    "district_name": "Khammam",
+    "ulb_id": "4",
+    "ulb_name": "Wyra"
+  },
+  {
+    "district_id": "32",
+    "district_name": "Mulugu",
+    "ulb_id": "2",
+    "ulb_name": "Mulugu"
+  },
+  {
+    "district_id": "33",
+    "district_name": "Narayanpet",
+    "ulb_id": "2",
+    "ulb_name": "Kosgi"
+  },
+  {
+    "district_id": "33",
+    "district_name": "Narayanpet",
+    "ulb_id": "4",
+    "ulb_name": "Maddur"
+  },
+  {
+    "district_id": "33",
+    "district_name": "Narayanpet",
+    "ulb_id": "1",
+    "ulb_name": "Makthal"
+  },
+  {
+    "district_id": "33",
+    "district_name": "Narayanpet",
+    "ulb_id": "3",
+    "ulb_name": "Narayanpet"
+  }
+]
